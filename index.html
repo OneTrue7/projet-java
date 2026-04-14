@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>NetDash - Supervision Réseau</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>🖥️ NetDash | Supervision Réseau</h1>
+
+<div class="search-box">
+<input type="text" id="searchInput" placeholder="Rechercher un serveur ou une IP..." onkeyup="filtrerServeurs()">
+</div>
+
+<div id="status-container"></div>
+
+<div class="controls">
+<button onclick="checkStatus()">Actualiser les serveurs</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
